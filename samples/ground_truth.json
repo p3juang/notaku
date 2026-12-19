@@ -1,0 +1,235 @@
+[
+  {
+    "id": "nota-01-bersih",
+    "desc": "Struk cetak bersih, 5 item (kasus normal)",
+    "toko": "TOKO BERKAH SEJAHTERA",
+    "tanggal": "19/12/2026",
+    "items": [
+      {
+        "nama": "Susu UHT 1L",
+        "qty": 2,
+        "harga_satuan": 18900,
+        "subtotal": 37800
+      },
+      {
+        "nama": "Roti Tawar Gandum",
+        "qty": 1,
+        "harga_satuan": 16500,
+        "subtotal": 16500
+      },
+      {
+        "nama": "Mie Instan Goreng",
+        "qty": 10,
+        "harga_satuan": 3500,
+        "subtotal": 35000
+      },
+      {
+        "nama": "Sabun Cuci Piring",
+        "qty": 1,
+        "harga_satuan": 12900,
+        "subtotal": 12900
+      },
+      {
+        "nama": "Kecap Manis 520ml",
+        "qty": 2,
+        "harga_satuan": 22400,
+        "subtotal": 44800
+      }
+    ],
+    "diskon": 0,
+    "pajak": 0,
+    "total": 147000,
+    "tunai": 150000,
+    "kembali": 3000
+  },
+  {
+    "id": "nota-02-miring-blur",
+    "desc": "Foto miring -5 derajat, blur, redup, diperkecil (kasus sulit)",
+    "toko": "MINIMARKET CAHAYA",
+    "tanggal": "18/12/2026",
+    "items": [
+      {
+        "nama": "Air Mineral 600ml",
+        "qty": 4,
+        "harga_satuan": 4000,
+        "subtotal": 16000
+      },
+      {
+        "nama": "Biskuit Cokelat",
+        "qty": 2,
+        "harga_satuan": 9800,
+        "subtotal": 19600
+      },
+      {
+        "nama": "Sampo Sachet",
+        "qty": 6,
+        "harga_satuan": 1500,
+        "subtotal": 9000
+      },
+      {
+        "nama": "Baterai AA Isi 4",
+        "qty": 1,
+        "harga_satuan": 32000,
+        "subtotal": 32000
+      }
+    ],
+    "diskon": 0,
+    "pajak": 0,
+    "total": 76600,
+    "tunai": 100000,
+    "kembali": 23400
+  },
+  {
+    "id": "nota-03-tulisan-tangan",
+    "desc": "Nota warung tulisan tangan (simulasi), 4 item (kasus sulit)",
+    "toko": "Warung Bu Sari",
+    "tanggal": "19",
+    "items": [
+      {
+        "nama": "Beras 2 kg",
+        "qty": 1,
+        "harga_satuan": 34000,
+        "subtotal": 34000
+      },
+      {
+        "nama": "Telur 1/2 kg",
+        "qty": 1,
+        "harga_satuan": 15000,
+        "subtotal": 15000
+      },
+      {
+        "nama": "Cabai rawit",
+        "qty": 2,
+        "harga_satuan": 8000,
+        "subtotal": 16000
+      },
+      {
+        "nama": "Bawang merah",
+        "qty": 1,
+        "harga_satuan": 12000,
+        "subtotal": 12000
+      }
+    ],
+    "diskon": 0,
+    "pajak": 0,
+    "total": 77000,
+    "tunai": 100000,
+    "kembali": 23000
+  },
+  {
+    "id": "nota-04-panjang",
+    "desc": "Struk panjang 12 item belanja bulanan",
+    "toko": "GROSIR MAKMUR ABADI",
+    "tanggal": "17/12/2026",
+    "items": [
+      {
+        "nama": "Beras Premium 10kg",
+        "qty": 1,
+        "harga_satuan": 132000,
+        "subtotal": 132000
+      },
+      {
+        "nama": "Minyak Goreng 2L",
+        "qty": 3,
+        "harga_satuan": 41500,
+        "subtotal": 124500
+      },
+      {
+        "nama": "Gula Pasir 1kg",
+        "qty": 4,
+        "harga_satuan": 17250,
+        "subtotal": 69000
+      },
+      {
+        "nama": "Tepung Terigu 1kg",
+        "qty": 2,
+        "harga_satuan": 11800,
+        "subtotal": 23600
+      },
+      {
+        "nama": "Kopi Bubuk 200g",
+        "qty": 2,
+        "harga_satuan": 23750,
+        "subtotal": 47500
+      },
+      {
+        "nama": "Teh Celup Isi 50",
+        "qty": 1,
+        "harga_satuan": 26900,
+        "subtotal": 26900
+      },
+      {
+        "nama": "Susu Kental Manis",
+        "qty": 6,
+        "harga_satuan": 12400,
+        "subtotal": 74400
+      },
+      {
+        "nama": "Mie Instan Kuah",
+        "qty": 20,
+        "harga_satuan": 3200,
+        "subtotal": 64000
+      },
+      {
+        "nama": "Deterjen Bubuk 800g",
+        "qty": 2,
+        "harga_satuan": 18900,
+        "subtotal": 37800
+      },
+      {
+        "nama": "Pasta Gigi 190g",
+        "qty": 2,
+        "harga_satuan": 15700,
+        "subtotal": 31400
+      },
+      {
+        "nama": "Tisu Wajah 250 sheet",
+        "qty": 3,
+        "harga_satuan": 11300,
+        "subtotal": 33900
+      },
+      {
+        "nama": "Gas LPG 3kg",
+        "qty": 1,
+        "harga_satuan": 21000,
+        "subtotal": 21000
+      }
+    ],
+    "diskon": 0,
+    "pajak": 0,
+    "total": 686000,
+    "tunai": 700000,
+    "kembali": 14000
+  },
+  {
+    "id": "nota-05-diskon-ppn",
+    "desc": "Struk dengan diskon dan PPN 11%",
+    "toko": "TOKO ELEKTRONIK SINAR",
+    "tanggal": "19/12/2026",
+    "items": [
+      {
+        "nama": "Kabel HDMI 1.5m",
+        "qty": 2,
+        "harga_satuan": 45000,
+        "subtotal": 90000
+      },
+      {
+        "nama": "Mouse Wireless",
+        "qty": 1,
+        "harga_satuan": 129000,
+        "subtotal": 129000
+      },
+      {
+        "nama": "Baterai AAA Isi 4",
+        "qty": 1,
+        "harga_satuan": 38000,
+        "subtotal": 38000
+      }
+    ],
+    "diskon": 25700,
+    "pajak": 25443,
+    "total": 256743,
+    "tunai": 300000,
+    "kembali": 43257
+  }
+]
