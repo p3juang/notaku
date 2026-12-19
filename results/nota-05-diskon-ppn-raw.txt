@@ -1,0 +1,6 @@
+
+<think>
+
+{"toko": "TOKO ELEKTRONIK SINAR", "tanggal": "19/12/2026", "items": [{"nama": "Kabel HDMI 1.5m", "qty": 2, "harga_satuan": "90000", "subtotal": "90000"}, {"nama": "Mouse Wireless", "qty": 1, "harga_satuan": "129000", "subtotal": "129000"}, {"nama": "Baterai AAA Isi 4", "qty": 1, "harga_satuan": "38000", "subtotal": "38000"}], "diskon": -25700, "pajak": 25443, "total": 256743, "tunai": 300000, "kembali": 43257}
+
+

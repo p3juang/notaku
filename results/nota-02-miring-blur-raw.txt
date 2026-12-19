@@ -1,0 +1,6 @@
+
+<think>
+
+{"toko": "MINIMARKET CAHAYA", "tanggal": "18/12/2026", "items": [{"nama": "Air Mineral", "qty": 4, "harga_satuan": "600", "subtotal": "2400"}, {"nama": "Biskuit Cokelat", "qty": 2, "harga_satuan": "9.000", "subtotal": "18000"}, {"nama": "Sampo Sachet", "qty": 6, "harga_satuan": "1.500", "subtotal": "9.000"}, {"nama": "Baterai AA Isi 4", "qty": 1, "harga_satuan": "32.000", "subtotal": "32000"}], "diskon": 0, "pajak": 0, "total": "76.600", "tunai": "0", "kembali": "23.400"}
+
+

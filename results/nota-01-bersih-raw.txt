@@ -1,0 +1,6 @@
+
+<think>
+
+{"toko": "TOKO BERKAH SEJAHTERA", "tanggal": "19/12/2026", "items": [{"nama": "Susu UHT 1L", "qty": 2, "harga_satuan": "37800", "subtotal": "37800"}, {"nama": "Roti Tawar Gandum", "qty": 1, "harga_satuan": "16500", "subtotal": "16500"}, {"nama": "Mie Instan Goreng", "qty": 10, "harga_satuan": "35000", "subtotal": "35000"}, {"nama": "Sabun Cuci Piring", "qty": 1, "harga_satuan": "12900", "subtotal": "12900"}, {"nama": "Kecap Manis 520ml", "qty": 2, "harga_satuan": "44800", "subtotal": "44800"}], "diskon": 0, "pajak": 0, "total": "147000", "tunai": "150000", "kembali": "3000"}
+
+

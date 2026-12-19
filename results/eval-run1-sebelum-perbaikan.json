@@ -1,0 +1,558 @@
+{
+  "nota-01-bersih": {
+    "desc": "Struk cetak bersih, 5 item (kasus normal)",
+    "wall_s": 39.6,
+    "peak_rss_mb": 1190,
+    "nota": {
+      "toko": "TOKO BERKAH SEJAHTERA",
+      "tanggal": "19/12/2026",
+      "items": [
+        {
+          "nama": "Susu UHT 1L",
+          "qty": 2,
+          "harga_satuan": 37800,
+          "subtotal": 37800
+        },
+        {
+          "nama": "Roti Tawar Gandum",
+          "qty": 1,
+          "harga_satuan": 16500,
+          "subtotal": 16500
+        },
+        {
+          "nama": "Mie Instan Goreng",
+          "qty": 10,
+          "harga_satuan": 35000,
+          "subtotal": 35000
+        },
+        {
+          "nama": "Sabun Cuci Piring",
+          "qty": 1,
+          "harga_satuan": 12900,
+          "subtotal": 12900
+        },
+        {
+          "nama": "Kecap Manis 520ml",
+          "qty": 2,
+          "harga_satuan": 44800,
+          "subtotal": 44800
+        }
+      ],
+      "diskon": 0,
+      "pajak": 0,
+      "total": 147000,
+      "tunai": 150000,
+      "kembali": 3000,
+      "jumlah_item": 147000,
+      "total_hitung": 147000
+    },
+    "flags": [
+      {
+        "level": "ragu",
+        "field": "items[0] Susu UHT 1L.subtotal",
+        "pesan": "qty x harga = 75600, terbaca 37800.",
+        "terbaca": 37800,
+        "hitungan": 75600
+      },
+      {
+        "level": "ragu",
+        "field": "items[2] Mie Instan Goreng.subtotal",
+        "pesan": "qty x harga = 350000, terbaca 35000.",
+        "terbaca": 35000,
+        "hitungan": 350000
+      },
+      {
+        "level": "ragu",
+        "field": "items[4] Kecap Manis 520ml.subtotal",
+        "pesan": "qty x harga = 89600, terbaca 44800.",
+        "terbaca": 44800,
+        "hitungan": 89600
+      }
+    ],
+    "score": {
+      "parse_ok": true,
+      "fields": {
+        "toko": true,
+        "total": true,
+        "tunai": true,
+        "kembali": true,
+        "diskon": true,
+        "pajak": true
+      },
+      "per_item": [
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": false,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": false,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": false,
+          "subtotal": true
+        }
+      ],
+      "item_match": 2,
+      "item_total": 5,
+      "items_read": 5
+    }
+  },
+  "nota-02-miring-blur": {
+    "desc": "Foto miring -5 derajat, blur, redup, diperkecil (kasus sulit)",
+    "wall_s": 27.2,
+    "peak_rss_mb": 1190,
+    "nota": {
+      "toko": "MINIMARKET CAHAYA",
+      "tanggal": "18/12/2026",
+      "items": [
+        {
+          "nama": "Air Mineral",
+          "qty": 4,
+          "harga_satuan": 600,
+          "subtotal": 2400
+        },
+        {
+          "nama": "Biskuit Cokelat",
+          "qty": 2,
+          "harga_satuan": 9000,
+          "subtotal": 18000
+        },
+        {
+          "nama": "Sampo Sachet",
+          "qty": 6,
+          "harga_satuan": 1500,
+          "subtotal": 9000
+        },
+        {
+          "nama": "Baterai AA Isi 4",
+          "qty": 1,
+          "harga_satuan": 32000,
+          "subtotal": 32000
+        }
+      ],
+      "diskon": 0,
+      "pajak": 0,
+      "total": 76600,
+      "tunai": 0,
+      "kembali": 23400,
+      "jumlah_item": 61400,
+      "total_hitung": 61400
+    },
+    "flags": [
+      {
+        "level": "ragu",
+        "field": "total",
+        "pesan": "Jumlah item - diskon + pajak = 61400, total terbaca 76600 (selisih 15200).",
+        "terbaca": 76600,
+        "hitungan": 61400
+      }
+    ],
+    "score": {
+      "parse_ok": true,
+      "fields": {
+        "toko": true,
+        "total": true,
+        "tunai": false,
+        "kembali": true,
+        "diskon": true,
+        "pajak": true
+      },
+      "per_item": [
+        {
+          "nama": false,
+          "qty": true,
+          "harga_satuan": false,
+          "subtotal": false
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": false,
+          "subtotal": false
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        }
+      ],
+      "item_match": 2,
+      "item_total": 4,
+      "items_read": 4
+    }
+  },
+  "nota-03-tulisan-tangan": {
+    "desc": "Nota warung tulisan tangan (simulasi), 4 item (kasus sulit)",
+    "wall_s": 36.2,
+    "peak_rss_mb": 1190,
+    "nota": {
+      "toko": "Warung Bu Sari",
+      "tanggal": "19 Desember 2026",
+      "items": [
+        {
+          "nama": "Beras 2 kg",
+          "qty": 1,
+          "harga_satuan": 34000,
+          "subtotal": 34000
+        },
+        {
+          "nama": "Telur 1/2 kg",
+          "qty": 1,
+          "harga_satuan": 15000,
+          "subtotal": 15000
+        },
+        {
+          "nama": "Cabai rawit",
+          "qty": 2,
+          "harga_satuan": 8000,
+          "subtotal": 16000
+        },
+        {
+          "nama": "Bawang merah",
+          "qty": 1,
+          "harga_satuan": 12000,
+          "subtotal": 12000
+        }
+      ],
+      "diskon": 0,
+      "pajak": 0,
+      "total": 77000,
+      "tunai": 100000,
+      "kembali": 23000,
+      "jumlah_item": 77000,
+      "total_hitung": 77000
+    },
+    "flags": [],
+    "score": {
+      "parse_ok": true,
+      "fields": {
+        "toko": true,
+        "total": true,
+        "tunai": true,
+        "kembali": true,
+        "diskon": true,
+        "pajak": true
+      },
+      "per_item": [
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        }
+      ],
+      "item_match": 4,
+      "item_total": 4,
+      "items_read": 4
+    }
+  },
+  "nota-04-panjang": {
+    "desc": "Struk panjang 12 item belanja bulanan",
+    "wall_s": 69.5,
+    "peak_rss_mb": 1224,
+    "nota": {
+      "toko": "GROSIR MAKMUR ABADI",
+      "tanggal": "17/12/2026",
+      "items": [
+        {
+          "nama": "Beras Premium 10kg",
+          "qty": 1,
+          "harga_satuan": 132000,
+          "subtotal": 132000
+        },
+        {
+          "nama": "Minyak Goreng 2L",
+          "qty": 3,
+          "harga_satuan": 41500,
+          "subtotal": 124500
+        },
+        {
+          "nama": "Gula Pasir 1kg",
+          "qty": 4,
+          "harga_satuan": 17250,
+          "subtotal": 69000
+        },
+        {
+          "nama": "Tepung Terigu 1kg",
+          "qty": 2,
+          "harga_satuan": 11800,
+          "subtotal": 23600
+        },
+        {
+          "nama": "Kopi Bubuk 200g",
+          "qty": 2,
+          "harga_satuan": 23750,
+          "subtotal": 47500
+        },
+        {
+          "nama": "Teh Celup Isi 50",
+          "qty": 1,
+          "harga_satuan": 26900,
+          "subtotal": 26900
+        },
+        {
+          "nama": "Susu Kental Manis",
+          "qty": 6,
+          "harga_satuan": 12400,
+          "subtotal": 74400
+        },
+        {
+          "nama": "Mie Instan Kuah",
+          "qty": 20,
+          "harga_satuan": 3200,
+          "subtotal": 64000
+        },
+        {
+          "nama": "Deterjen Bubuk 800g",
+          "qty": 2,
+          "harga_satuan": 18900,
+          "subtotal": 37800
+        },
+        {
+          "nama": "Pasta Gigi 190g",
+          "qty": 2,
+          "harga_satuan": 15700,
+          "subtotal": 31400
+        },
+        {
+          "nama": "Tisu Wajah 250 sheet",
+          "qty": 3,
+          "harga_satuan": 11300,
+          "subtotal": 33900
+        },
+        {
+          "nama": "Gas LPG 3kg",
+          "qty": 1,
+          "harga_satuan": 21000,
+          "subtotal": 21000
+        }
+      ],
+      "diskon": 0,
+      "pajak": 0,
+      "total": 686000,
+      "tunai": 700000,
+      "kembali": 14000,
+      "jumlah_item": 686000,
+      "total_hitung": 686000
+    },
+    "flags": [],
+    "score": {
+      "parse_ok": true,
+      "fields": {
+        "toko": true,
+        "total": true,
+        "tunai": true,
+        "kembali": true,
+        "diskon": true,
+        "pajak": true
+      },
+      "per_item": [
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        }
+      ],
+      "item_match": 12,
+      "item_total": 12,
+      "items_read": 12
+    }
+  },
+  "nota-05-diskon-ppn": {
+    "desc": "Struk dengan diskon dan PPN 11%",
+    "wall_s": 29.7,
+    "peak_rss_mb": 1224,
+    "nota": {
+      "toko": "TOKO ELEKTRONIK SINAR",
+      "tanggal": "19/12/2026",
+      "items": [
+        {
+          "nama": "Kabel HDMI 1.5m",
+          "qty": 2,
+          "harga_satuan": 90000,
+          "subtotal": 90000
+        },
+        {
+          "nama": "Mouse Wireless",
+          "qty": 1,
+          "harga_satuan": 129000,
+          "subtotal": 129000
+        },
+        {
+          "nama": "Baterai AAA Isi 4",
+          "qty": 1,
+          "harga_satuan": 38000,
+          "subtotal": 38000
+        }
+      ],
+      "diskon": -25700,
+      "pajak": 25443,
+      "total": 256743,
+      "tunai": 300000,
+      "kembali": 43257,
+      "jumlah_item": 257000,
+      "total_hitung": 308143
+    },
+    "flags": [
+      {
+        "level": "ragu",
+        "field": "items[0] Kabel HDMI 1.5m.subtotal",
+        "pesan": "qty x harga = 180000, terbaca 90000.",
+        "terbaca": 90000,
+        "hitungan": 180000
+      },
+      {
+        "level": "ragu",
+        "field": "total",
+        "pesan": "Jumlah item - diskon + pajak = 308143, total terbaca 256743 (selisih -51400).",
+        "terbaca": 256743,
+        "hitungan": 308143
+      }
+    ],
+    "score": {
+      "parse_ok": true,
+      "fields": {
+        "toko": true,
+        "total": true,
+        "tunai": true,
+        "kembali": true,
+        "diskon": false,
+        "pajak": true
+      },
+      "per_item": [
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": false,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        },
+        {
+          "nama": true,
+          "qty": true,
+          "harga_satuan": true,
+          "subtotal": true
+        }
+      ],
+      "item_match": 2,
+      "item_total": 3,
+      "items_read": 3
+    }
+  }
+}

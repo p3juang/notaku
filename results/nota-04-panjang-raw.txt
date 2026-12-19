@@ -1,0 +1,6 @@
+
+<think>
+
+{"toko": "GROSIR MAKMUR ABADI", "tanggal": "17/12/2026", "items": [{"nama": "Beras Premium 10kg", "qty": 1, "harga_satuan": "132.000", "subtotal": "132.000"}, {"nama": "Minyak Goreng 2L", "qty": 3, "harga_satuan": "41.500", "subtotal": "124.500"}, {"nama": "Gula Pasir 1kg", "qty": 4, "harga_satuan": "17.250", "subtotal": "69.000"}, {"nama": "Tepung Terigu 1kg", "qty": 2, "harga_satuan": "11.800", "subtotal": "23.600"}, {"nama": "Kopi Bubuk 200g", "qty": 2, "harga_satuan": "23.750", "subtotal": "47.500"}, {"nama": "Teh Celup Isi 50", "qty": 1, "harga_satuan": "26.900", "subtotal": "26.900"}, {"nama": "Susu Kental Manis", "qty": 6, "harga_satuan": "12.400", "subtotal": "74.400"}, {"nama": "Mie Instan Kuah", "qty": 20, "harga_satuan": "3.200", "subtotal": "64.000"}, {"nama": "Deterjen Bubuk 800g", "qty": 2, "harga_satuan": "18.900", "subtotal": "37.800"}, {"nama": "Pasta Gigi 190g", "qty": 2, "harga_satuan": "15.700", "subtotal": "31.400"}, {"nama": "Tisu Wajah 250 sheet", "qty": 3, "harga_satuan": "11.300", "subtotal": "33.900"}, {"nama": "Gas LPG 3kg", "qty": 1, "harga_satuan": "21.000", "subtotal": "21.000"}], "diskon": 0, "pajak": 0, "total": "686.000", "tunai": "700.000", "kembali": "14.000"}
+
+

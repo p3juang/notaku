@@ -1,0 +1,7 @@
+== nota-01-bersih: Struk cetak bersih, 5 item (kasus normal)
+   40.2 dtk, RAM 1189 MiB, item persis 5/5, flag koreksi 0
+== nota-02-miring-blur: Foto miring -5 derajat, blur, redup, diperkecil (kasus sulit)
+   76.6 dtk, RAM 1189 MiB, item persis 0/4, flag koreksi 2
+== nota-03-tulisan-tangan: Nota warung tulisan tangan (simulasi), 4 item (kasus sulit)
+   91.7 dtk, RAM 1191 MiB, item persis 0/4, flag koreksi 1
+== nota-04-panjang: Struk panjang 12 item belanja bulanan

@@ -1,0 +1,20 @@
+
+<think>
+
+{
+    "toko": "Warung Bu Sari",
+    "tanggal": "19 Desember 2026",
+    "items": [
+        {"nama": "Beras 2 kg", "qty": 1, "harga_satuan": "34000", "subtotal": "34000"},
+        {"nama": "Telur 1/2 kg", "qty": 1, "harga_satuan": "15000", "subtotal": "15000"},
+        {"nama": "Cabai rawit", "qty": 2, "harga_satuan": "8000", "subtotal": "16000"},
+        {"nama": "Bawang merah", "qty": 1, "harga_satuan": "12000", "subtotal": "12000"}
+    ],
+    "diskon": 0,
+    "pajak": 0,
+    "total": "77000",
+    "tunai": "100000",
+    "kembali": "23000"
+}
+
+
