@@ -1,0 +1,10 @@
+__pycache__/
+models/
+bin/
+*.csv
+demo/frame-*.png
+demo/frames.txt
+*.gguf
+llama-*/
+.cache/
+*.pyc
